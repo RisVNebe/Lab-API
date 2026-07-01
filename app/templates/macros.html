@@ -1,0 +1,20 @@
+{% macro table(type_buildings_head, type_buildings_body) %}    
+    <table style="border: solid; margin: 30px;"> 
+      <thead>  
+        <tr>  
+            {% for item in type_buildings_head %} 
+              <th> {{ item }} </th> 
+            {% endfor %}  
+          </tr> 
+      </thead> 
+      <tbody>
+        {% for row in type_buildings_body %}        
+          <tr>   
+            {% for item in row %} 
+              <td> {{ item }} </td> 
+            {% endfor %}  
+          </tr> 
+          {% endfor %} 
+        </tbody> 
+    </table> 
+{% endmacro %}

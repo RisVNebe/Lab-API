@@ -1,0 +1,40 @@
+<!doctype html> 
+<html lang="ru"> 
+<head> 
+<meta charset="UTF-8"> 
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') 
+}}"> 
+</head> 
+<body> 
+  <nav>
+    <a href="#table1">Первое задание</a>
+    <a href="#table2">Второе задание</a>
+    <a href="#table3">Третье задание</a>
+    <a href="#table4">Четвертое задание</a>
+    <a href="#table5">Пятое задание</a>
+  </nav>
+  <h1> 
+    Самые высокие здания и сооружения 
+  </h1> 
+   {# Import the macros #}
+    {% from 'macros.html' import table %}
+    <div id="table1">
+    {{ table(Q_first_head, Q_first_body) }}
+    </div>
+    <div id="table2">
+    {{ table(Q_Second_head, Q_Second_body) }}
+    </div>
+    <div id="table3">
+    {{ table(Q_Third_head, Q_Third_body) }}
+    </div>
+    <div id="table4">
+    {{ table(Q_Firth_head, Q_Firth_body) }}
+    </div>
+    <div id="table5">
+    {{ table(Q_Fifth2_head, Q_Fifth2_body) }}
+    </div>
+    <div id="table6">
+    {{ table(Q_temp2_head, Q_temp2_body) }}
+    </div>
+</body> 
+</html> 
